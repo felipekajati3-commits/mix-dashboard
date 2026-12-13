@@ -1,6 +1,25 @@
 {
   "partidas": [
     {
+      "id": "8teyp4ewmxlakqeo",
+      "criado_em": "2026-12-13T03:36:19.918Z",
+      "vencedor": "A",
+      "placarA": 13,
+      "placarB": 10,
+      "mapa": null,
+      "mapa_origem": null,
+      "matchid": 2010,
+      "jogadoresA": null,
+      "jogadoresB": null,
+      "sorteio_em": null,
+      "jogadoresMatchZyA": null,
+      "jogadoresMatchZyB": null,
+      "mapeamento": "padrao",
+      "team1_nome": "team_GhostLCS",
+      "team2_nome": "team_TWTFraNks",
+      "_chaveDedup": "2010:"
+    },
+    {
       "id": "2qb1a3k7mwwwa4gy",
       "criado_em": "2026-11-26T01:49:42.332Z",
       "vencedor": "A",
@@ -306,5 +325,5 @@
       "_chaveDedup": "2000:"
     }
   ],
-  "atualizado_em": "2026-11-26T01:49:42.562Z"
+  "atualizado_em": "2026-12-13T03:36:20.400Z"
 }
