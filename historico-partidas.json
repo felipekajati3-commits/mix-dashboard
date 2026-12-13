@@ -1,6 +1,25 @@
 {
   "partidas": [
     {
+      "id": "hsnwf5dxmxlc7ae3",
+      "criado_em": "2026-12-13T04:21:51.952Z",
+      "vencedor": "B",
+      "placarA": 4,
+      "placarB": 13,
+      "mapa": "Inferno",
+      "mapa_origem": "sorteio",
+      "matchid": 2011,
+      "jogadoresA": null,
+      "jogadoresB": null,
+      "sorteio_em": null,
+      "jogadoresMatchZyA": null,
+      "jogadoresMatchZyB": null,
+      "mapeamento": "padrao",
+      "team1_nome": "team_Blackbart",
+      "team2_nome": "team_GhostLCS",
+      "_chaveDedup": "2011:"
+    },
+    {
       "id": "8teyp4ewmxlakqeo",
       "criado_em": "2026-12-13T03:36:19.918Z",
       "vencedor": "A",
@@ -325,5 +344,5 @@
       "_chaveDedup": "2000:"
     }
   ],
-  "atualizado_em": "2026-12-13T03:36:20.400Z"
+  "atualizado_em": "2026-12-13T04:21:52.349Z"
 }
